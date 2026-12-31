@@ -1,308 +1,311 @@
-# DRS Softech PST Viewer Tool
 
-## Product Overview
+**DRS Softech IMAP to Google Workspace Migration Tool** is a dedicated email migration solution designed to transfer emails from any IMAP-enabled account, including Gmail, Yahoo Mail, Zoho Mail, AOL, Outlook.com, and other IMAP servers, directly to Google Workspace (formerly G Suite). Built for IT administrators, managed service providers (MSPs), and organizations of all sizes, the software simplifies individual and large-scale mailbox migration with Single Account and Batch/CSV modes. It supports Google Workspace authentication through JSON Key and P12 Key files, source-to-destination mailbox mapping, and migration of email messages and attachments while retaining supported folder organization and email properties. Advanced features such as incremental migration, duplicate removal, date filters, email preview, and detailed migration reports provide control over the migration process.
 
-The DRS Softech PST Viewer Tool is a professional solution designed to open, view, read, and manage Outlook PST and OST files without requiring Microsoft Outlook installation. It allows users to preview mailbox data, including emails, contacts, calendars, tasks, notes, and attachments.
 
-The software provides multiple export options to save mailbox data in PST, MBOX, EML, MSG, PDF, and CSV formats. Users can also migrate PST mailbox data directly to Microsoft 365 (Office 365) using advanced filters, mailbox mapping, and secure authentication options.
+[DRS Softech IMAP to Google Workspace Migration Tool](https://www.drssoftech.com/imap-to-google-workspace/)
 
-With features such as Smart Search, duplicate removal, PST splitting, attachment extraction, and live migration monitoring, the tool helps individuals and administrators manage Outlook mailbox data efficiently.
+## Enterprise-Grade Features of DRS Softech IMAP to Google Workspace Migration Tool
 
-## Download Links
+- **Migrate Any IMAP Account to Google Workspace:** Transfer emails from Gmail, Yahoo Mail, Zoho Mail, AOL, Outlook.com, and other IMAP-enabled email services.
+- **Single Account and Batch/CSV Migration:** Migrate one mailbox or multiple IMAP accounts using CSV-based processing.
+- **Google Workspace Authentication:** Connect using supported JSON Key File or P12 Key File authentication workflows.
+- **Flexible Mailbox Mapping:** Map source IMAP accounts to their corresponding Google Workspace destination users.
+- **Folder Hierarchy Preservation:** Retain supported mailbox folders, subfolders, and email organization.
+- **Mailbox Tree Preview:** Preview mailbox folders, subfolders, email details, and folder-wise email counts before migration.
+- **Incremental Migration:** Skip previously migrated emails during subsequent migration sessions.
+- **Advanced Email Filters:** Apply date-based filters and filters using Subject, To, From, CC, BCC, and Body fields.
+- **Duplicate Email Removal:** Identify duplicate messages using To, From, Subject, Body, and CC criteria.
+- **Attachment Management:** Save email attachments separately and configure custom folder names.
+- **Free Up Server Space:** Manage source mailbox storage after a successful backup or migration.
+- **Multiple Export Formats:** Export IMAP emails to PST, MBOX, PDF, JSON, DOC, DOCX, EML, MSG, and CSV.
+- **Task Monitoring and Reports:** Monitor active migration operations and review completed tasks through reports.
+- **Free Trial Version:** Evaluate the software with a limit of up to 100 email items per folder.
+- **Windows and Mac Compatibility:** Supports Windows systems and macOS devices running on Apple Silicon processors.
+- **Privacy-Focused Processing:** DRS Softech states that it does not collect or store user credentials, email content, or organizational data.
 
-<p align="center">
-  <a href="https://www.data-recovery-solutions.com/demo/pst-file-viewer.exe">
-    <img src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows">
-  </a>
-</p>
+## Simplify IMAP to Google Workspace Migration
 
-**Official Product Page:** https://www.drssoftech.com/pst-viewer-tool/
+Simplify email migration from an IMAP-enabled server to Google Workspace using DRS Softech IMAP to Google Workspace Migration Tool. Connect source mailboxes, preview emails and folders, authenticate Google Workspace accounts using supported JSON or P12 Key workflows, map source users to destination users, and migrate selected mailbox data through a structured process.
 
-## Key Features
+[IMAP to Google Workspace Migration Guide](https://www.drssoftech.com/blog/migrate-imap-email-to-google-workspace/)
 
-- Open and preview PST and OST files without installing Microsoft Outlook.
-- Load PST files from configured Outlook profiles or browse files manually.
-- Add multiple PST/OST files using folder selection or drag and drop.
-- Preview emails, contacts, calendars, tasks, notes, and attachments.
-- Search emails by sender, recipient, subject, attachment, and date range.
-- View email body content, headers, MIME structure, and raw HTML.
-- Export mailbox data into PST, MBOX, EML, MSG, PDF, and CSV formats.
-- Migrate PST mailbox data directly to Microsoft 365 (Office 365).
-- Support Modern Authentication and Client Secret authentication.
-- Map multiple PST files to destination mailboxes using CSV import.
-- Remove duplicate emails and contacts before exporting.
-- Apply date range and text-based filters to select mailbox data.
-- Split large PST files and PDF outputs according to size limits.
-- Extract email attachments separately or include them in exported files.
-- Resume unfinished exports using Skip Existing / Resume Export.
-- Monitor migration progress with live statistics and detailed session logs.
+## Why Choose DRS Softech IMAP to Google Workspace Migration Tool
 
-## Supported File Formats
+### Enterprise-Ready Bulk IMAP Migration
 
-### Input Formats
+Migrate multiple IMAP mailboxes to Google Workspace in a single operation. The Batch/CSV migration option allows IT administrators and managed service providers to process multiple mailboxes with account mapping and centralized task management. It can reduce manual effort during organization-wide email migration projects.
 
-- PST (Personal Storage Table)
-- OST (Offline Storage Table)
+### Secure Migration with Mailbox Organization
 
-### Output Formats
+Transfer email messages, attachments, folders, and supported mailbox properties from IMAP servers to Google Workspace. The software supports Google Workspace authentication through JSON Key and P12 Key files. Migration results depend on source IMAP access, destination configuration, and the permissions granted to the migration account.
+
+### Smart Migration Management
+
+Control migration using advanced filtering, incremental migration, duplicate removal, mailbox preview, and detailed reporting. These features help administrators select required emails, avoid unnecessary repeat transfers, and review migration results.
+
+## Advanced Features of DRS Softech IMAP to Google Workspace Migration Tool
+
+### 1. Migrate Emails from Multiple IMAP Email Services
+
+Migrate mailbox data from IMAP-enabled email platforms, including Gmail, Yahoo Mail, Zoho Mail, Outlook.com, AOL, and other compatible IMAP servers. The software connects to the source email server and transfers selected mailbox data to Google Workspace without requiring manual forwarding of individual messages.
+
+### 2. Single Account and Batch/CSV Migration
+
+Choose between Single Account and Batch/CSV modes according to your migration requirements. Single Account mode is suitable for an individual mailbox, while Batch/CSV mode allows administrators to process multiple source mailboxes. This is useful for businesses migrating many email accounts.
+
+### 3. Google Workspace Authentication Using JSON and P12 Keys
+
+Authenticate Google Workspace destination accounts using the supported JSON Key File or P12 Key File methods. The product describes support for Google Cloud Service Account authentication and Domain-Wide Delegation. Administrators must configure the required Google Cloud and Workspace permissions before migration.
+
+### 4. Flexible Google Workspace User Mapping
+
+Map source IMAP accounts to their corresponding Google Workspace destination mailboxes. Administrators can review source and destination account mapping before starting migration to help ensure that messages are transferred to the intended users.
+
+### 5. Preview Mailbox Data Before Migration
+
+Preview the source mailbox structure before transferring data to Google Workspace. The preview feature displays folders, subfolders, email details, and folder-wise email counts. Users can select specific folders and mailbox items for migration.
+
+### 6. Preserve Folder Hierarchy and Supported Email Properties
+
+Maintain the source mailbox organization during migration. The software transfers email messages and associated attachments while retaining supported folder structures, subfolders, and standard email properties. Some provider-specific metadata may not be preserved.
+
+### 7. Incremental Migration with Skip Previously Migrated Data
+
+The **Skip Previously Migrated Data** option helps prevent previously migrated emails from being transferred repeatedly during subsequent migration sessions.
+
+**For example:** If an administrator migrates 10,000 emails initially and another 500 emails arrive later, the incremental migration option is intended to skip previously migrated data and process newly added messages. Actual behavior depends on the software's comparison method and migration records.
+
+### 8. Remove Duplicate Emails During Migration
+
+Identify duplicate emails during migration using attributes such as To, From, Subject, Body, and CC. This feature can help reduce repeated messages in the destination mailbox.
+
+### 9. Advanced Date Filter and Mail Filter
+
+Select the emails required for migration using filtering options.
+
+- **Date Filter:** Select emails within a specified start and end date.
+- **Subject Filter:** Filter messages using subject keywords.
+- **From Filter:** Filter messages by sender address.
+- **To Filter:** Select emails sent to particular recipients.
+- **CC and BCC Filter:** Refine results using carbon-copy and blind-carbon-copy fields.
+- **Body Filter:** Filter messages using content in the email body.
+
+These options provide control over selective IMAP to Google Workspace migration.
+
+### 10. Save Attachments Separately and Customize Folder Names
+
+Save email attachments separately from mailbox data and configure custom folder names to organize exported information. These options can be useful when managing large mailbox migration projects and email archives.
+
+### 11. Free Up Source IMAP Server Space
+
+Manage source mailbox storage after a successful migration using the **Free Up Server Space** option. Depending on the selected settings, the software can move processed emails to the Bin or permanently delete them from the source IMAP account.
+
+**Note:** Permanently deleting emails may cause irreversible data loss. Verify the destination mailbox and maintain a separate backup before using this option.
+
+### 12. Export IMAP Emails into Multiple File Formats
+
+Along with direct migration to Google Workspace, the software supports exporting IMAP mailbox data into multiple file formats:
 
 - PST
 - MBOX
+- PDF
+- JSON
+- DOC
+- DOCX
 - EML
 - MSG
-- PDF
 - CSV
 
-## Supported Mailbox Data
+These formats support different requirements, including Outlook compatibility, email archiving, documentation, individual message storage, and data analysis.
 
-The software allows users to preview and manage the following Outlook mailbox items:
+### 13. Active Tasks and Detailed Migration Reports
 
-- Emails
-- Contacts
-- Calendars
-- Tasks
-- Notes
-- Email Attachments
+Monitor ongoing migration activities through the Active Tasks section. Users can check migration progress while processing multiple mailboxes. The All Reports section provides records of completed migration operations for review.
 
-## Export and Migration Options
+### 14. Windows and Mac Compatibility
 
-### 1. PST File Export
+The software provides a structured interface for connecting IMAP accounts, selecting Google Workspace destination mailboxes, configuring authentication, and applying migration filters. It offers Windows and Mac versions; check the current product specification for supported operating-system releases and hardware requirements.
 
-Export selected mailbox folders and items into a new PST file while maintaining the original folder hierarchy.
+### 15. Free Demo and Flexible Licensing
 
-### 2. MBOX Export
+The free demo version allows users to evaluate the migration process before purchasing a license. The stated trial limit is up to 100 email items per folder. The full version removes this item-processing limitation, subject to the purchased license and product terms.
 
-Save Outlook mailbox emails in MBOX format for use with compatible email clients and applications.
+## What Data Can IMAP to Google Workspace Migration Transfer?
 
-### 3. EML and MSG Export
+IMAP is primarily designed to synchronize and transfer email-related mailbox data. The migration process can support the following data types:
 
-Export individual email messages into EML or MSG format while retaining their associated email information.
+- **Email Messages:** Transfer messages from source IMAP mailboxes to Google Workspace Gmail accounts.
+- **Inbox and Sent Items:** Migrate supported standard mailbox folders.
+- **Custom Folders:** Transfer user-created folders and subfolders where supported.
+- **Email Attachments:** Transfer attachments associated with email messages.
+- **Folder Hierarchy:** Retain supported mailbox organization and folder structure.
+- **Email Properties:** Preserve supported email attributes and standard mailbox flags.
 
-### 4. PDF Export
+## What IMAP to Google Workspace Migration Cannot Transfer
 
-Convert Outlook emails into PDF documents. Users can save each email as an individual PDF or combine multiple emails into a single PDF file.
+Because IMAP primarily handles email messages and folders, it does not migrate every type of mailbox or organizational data. The following items generally require separate migration methods:
 
-### 5. CSV Export
+- **Contacts:** Address books and contact information.
+- **Calendars:** Calendar events, appointments, and schedules.
+- **Tasks:** Personal and organizational task lists.
+- **Notes:** Email-client notes and other non-email content.
+- **Mailbox Rules:** Client-side rules, automatic forwarding, and filtering configurations.
+- **Email Signatures:** Configured signatures and automatic signature settings.
+- **Mailbox Permissions:** Delegated access and mailbox permissions.
+- **Provider-Specific Metadata:** Some Gmail labels, Outlook categories, and other proprietary metadata may not be preserved.
+- **Organization Settings:** Tenant-wide security policies, administrative settings, and user configurations.
 
-Export supported mailbox data into CSV format for easier data access and management.
+## Supported IMAP Email Services
 
-### 6. Office 365 Migration
+The software can connect to IMAP-enabled email services when the required server details and account permissions are available. Examples include:
 
-Transfer PST mailbox data directly to Microsoft 365 using Modern Authentication or Azure application credentials. The software supports mailbox mapping, selective data migration, and live progress monitoring.
+- Gmail
+- Yahoo Mail
+- Zoho Mail
+- AOL Mail
+- Outlook.com
+- GoDaddy Email
+- Roundcube-hosted mailboxes
+- Horde-hosted mailboxes
+- Dovecot-based IMAP servers
+- Courier-based IMAP servers
+- Kerio
+- Zimbra
+- IceWarp
+- SmarterMail
+- MailEnable
+- cPanel-hosted email
+- Other IMAP-compatible servers
 
-## Advanced Features
+Availability depends on the provider's IMAP support, authentication requirements, and account configuration.
 
-### Mailbox Preview
+## Common Business Use Cases for IMAP to Google Workspace Migration
 
-Open PST and OST files and browse their folder hierarchy before exporting. Preview email content, attachments, headers, MIME information, raw HTML, contacts, calendars, tasks, and notes.
+### 1. Business Email Migration to Google Workspace
 
-### Smart Search
+Organizations moving from traditional email hosting providers to Google Workspace can transfer historical email data into Gmail. Batch mailbox processing, destination account mapping, and selective migration can help businesses consolidate email accounts.
 
-Find specific emails using multiple search criteria:
+### 2. Large-Scale Mailbox Migration for IT Administrators
 
-- From Address
-- To Address
-- Subject
-- Emails with Attachments
-- Date Range
+IT administrators managing employee mailboxes can use Batch/CSV mode to migrate multiple IMAP accounts to Google Workspace. Account mapping and migration reports help organize larger email migration projects.
 
-### Duplicate Email and Contact Removal
+### 3. Managed Service Providers (MSPs)
 
-Identify duplicate emails and contacts before exporting. The Duplicate Email Filter compares fields such as sender, recipient, subject, and email body. Duplicate items can be removed or saved separately.
+Managed service providers handling email migrations for multiple clients can use the software to connect to different IMAP servers, map destination Google Workspace users, and monitor migration operations through Active Tasks and All Reports.
 
-### Advanced Email Filters
+### 4. Email Hosting Provider Migration
 
-Select only the mailbox data required for export using:
+Businesses switching from Yahoo, Zoho, AOL, GoDaddy, or other IMAP-based hosting platforms to Google Workspace can transfer historical mailbox data without manually forwarding individual emails.
 
-- Date Range Filter
-- From Filter
-- To Filter
-- Subject Filter
+### 5. Domain Migration and Workspace Deployment
 
-### PST File Splitting
+Organizations adopting Google Workspace for a business domain can migrate existing IMAP mailbox content to newly created Google Workspace users. Account mapping helps associate source email addresses with intended destination accounts.
 
-Divide large PST files into smaller files according to the selected size limit. PST files exceeding 45 GB are split automatically.
+## IMAP to Google Workspace Migration Tool: Free Trial vs. Full Version
 
-### PDF Splitting and Attachment Management
+The trial version allows users to evaluate the software's migration capabilities before purchasing a license.
 
-- Save each email as an individual PDF.
-- Merge multiple emails into a single PDF.
-- Automatically split a single PDF exceeding 500 MB.
-- Include attachments with exported emails.
-- Extract attachments separately.
-- Save attachments as pages or exclude them from the export.
-
-### Resume Export
-
-The Skip Existing / Resume Export option allows users to continue unfinished export sessions without repeating data that has already been saved.
-
-### Office 365 Authentication
-
-The software supports the following Microsoft 365 authentication methods:
-
-- Modern Authentication (Single User)
-- Modern Authentication (Administrator)
-- Tenant ID
-- Client ID
-- Client Secret
-
-Administrator authentication also supports MFA approval through Microsoft Authenticator.
-
-### CSV-Based Mailbox Mapping
-
-Import multiple users using the provided sample CSV template. Assign PST files to the appropriate Microsoft 365 User or Shared Mailbox through the available destination mailbox list.
-
-### Live Migration Statistics and Logs
-
-Monitor migration progress through the live statistics window, which displays:
-
-- Network Status
-- Destination Mailbox
-- Migration Time
-- Progress
-- Total Items
-- Skipped Items
-- Failed Items
-- Saved Attachments
-- Data Processed
-
-Users can also access migration session logs for reviewing migration activities.
-
-## Office 365 Migration Process
-
-1. Download and install the DRS Softech PST Viewer Tool.
-2. Launch the software and add the required PST files.
-3. Select the mailbox folders and items you want to migrate.
-4. Choose Microsoft 365 (Office 365) as the destination.
-5. Sign in using Modern Authentication or provide the Tenant ID, Client ID, and Client Secret.
-6. Select the destination Microsoft 365 mailbox.
-7. Import users through CSV if performing bulk mailbox mapping.
-8. Choose the required mailbox items, including emails, contacts, and calendar data.
-9. Apply available filters and duplicate removal options.
-10. Start the migration and monitor progress through live statistics.
-11. Review the migration session logs after completion.
-
-## Step-by-Step PST Viewing and Export Process
-
-1. Download and install the DRS Softech PST Viewer Tool.
-2. Launch the application and select **Select Files** or **Select Folder**.
-3. Browse and add the required PST or OST files.
-4. Click **Open - Next** to load the mailbox data.
-5. Browse the folder hierarchy and select the required mailbox folder.
-6. Preview emails, contacts, calendars, tasks, notes, and attachments.
-7. Apply Smart Search or available filters to find specific items.
-8. Select the mailbox items you want to export.
-9. Choose the required output format, such as PST, MBOX, EML, MSG, PDF, or CSV.
-10. Select the destination location and configure the available export options.
-11. Click **Convert** to begin the export process.
-
-## Real-Life Use Cases
-
-### 1. Opening PST Files Without Outlook
-
-**Scenario:** An employee receives an old PST archive but does not have Microsoft Outlook installed on their computer.
-
-**How the Tool Helps:** Open the PST file directly, browse mailbox folders, preview emails, and search for specific messages without installing Outlook.
-
-### 2. Exporting Emails for Legal or Business Records
-
-**Scenario:** A company needs to save important email conversations as PDF documents for documentation and recordkeeping.
-
-**How the Tool Helps:** Apply date and text filters, preview the required messages, and export them as individual or merged PDF files.
-
-### 3. Migrating Multiple PST Archives to Office 365
-
-**Scenario:** An IT administrator needs to transfer several PST archives into different Microsoft 365 mailboxes.
-
-**How the Tool Helps:** Import mailbox mappings through CSV, authenticate with administrator credentials, assign destination mailboxes, and monitor migration progress.
-
-### 4. Managing Duplicate Emails
-
-**Scenario:** A user has multiple PST archives containing repeated email messages and contacts.
-
-**How the Tool Helps:** Use duplicate detection options to identify and remove repeated items before exporting mailbox data.
-
-### 5. Splitting Large PST Files
-
-**Scenario:** An organization needs to divide a large Outlook PST archive into smaller files for easier storage and management.
-
-**How the Tool Helps:** Use the PST Split option to divide large mailbox files according to the configured size limits.
-
-## Free Demo Version vs. Full Version
-
-The free demo version allows users to preview up to 20,000 emails and save or migrate up to 100 emails per folder.
-
-| Feature | Free Version | Full Version |
+| Software Feature | Free Version | Full Version |
 |---|---|---|
-| Open and preview PST/OST files | Up to 20,000 emails | Single License: 20,000 email previews; remaining licenses: unlimited previews |
-| Save data as PST, EML, MSG, PDF, MBOX, and CSV | Up to 100 emails per folder | Complete mailbox |
-| Migrate PST data to Office 365 | Up to 100 emails per folder | Complete mailbox |
-| Open PST/OST without Outlook | Available | Available |
-| Preview emails with attachments | Available | Available |
-| Add multiple PST files | Available | Available |
-| Smart Search | Available | Available |
-| Preserve folder hierarchy | Available | Available |
-| Date and text filters | Available | Available |
-| Remove duplicate emails | Available | Available |
-| Split PST or PDF output | Available | Available |
-| CSV user import | Available | Available |
-| Migration logs | Available | Available |
-| Technical Support | Demo support | 24/7 Technical Support |
+| IMAP to Google Workspace Migration | Up to 100 items per folder | Unrestricted item processing |
+| Single Account Migration | Trial limit applies | Available |
+| Batch/CSV Migration | Trial limit applies | Available |
+| JSON Key Authentication | Trial evaluation | Available |
+| P12 Key Authentication | Trial evaluation | Available |
+| Google Workspace Account Mapping | Trial evaluation | Available |
+| Date Filter | Trial evaluation | Available |
+| Advanced Mail Filter | Trial evaluation | Available |
+| Skip Previously Migrated Data | Trial evaluation | Available |
+| Duplicate Email Removal | Trial evaluation | Available |
+| Save Attachments Separately | Trial evaluation | Available |
+| Free Up Server Space | Trial evaluation | Available |
+| Active Tasks and Reports | Trial evaluation | Available |
+| Technical Support | Subject to trial policy | Subject to purchased license |
 
-## Frequently Asked Questions (FAQs)
+**Note:** The stated free-version limit is up to 100 email items per folder. Check the current vendor licensing terms for exact feature and support entitlements.
 
-### 1. What is the DRS Softech PST Viewer Tool?
+## System Requirements
 
-The DRS Softech PST Viewer Tool is a professional application that allows users to open, read, preview, and manage Outlook PST and OST files without installing Microsoft Outlook.
+### Windows System Requirements
 
-### 2. Can I open PST files without Microsoft Outlook?
+| Specification | Requirement |
+|---|---|
+| Operating System | Supported Windows versions |
+| Processor | Compatible Intel or AMD processor |
+| RAM | 4 GB minimum; 8 GB recommended |
+| Installation Space | Allow approximately 500 MB |
+| Storage Space | Additional free space for migrated or exported mailbox data |
+| Internet Connection | Required for online source and destination connections |
 
-Yes. The software allows users to open and preview PST files independently without requiring Microsoft Outlook installation.
+### Mac System Requirements
 
-### 3. Which file formats does the software support?
+| Specification | Requirement |
+|---|---|
+| Processor | Supported Apple Silicon processor |
+| RAM | 4 GB minimum; 8 GB recommended |
+| Installation Space | Allow approximately 1 GB |
+| Storage Space | Additional free space for migrated or exported mailbox data |
+| Operating System | Supported macOS version |
+| Internet Connection | Required for online source and destination connections |
 
-The tool supports PST and OST files for viewing. Users can export mailbox data into PST, MBOX, EML, MSG, PDF, and CSV formats.
+### Additional Requirements
 
-### 4. Can I preview emails and attachments before exporting?
+- **Source IMAP Account:** Valid email address and password or app password, as required by the provider.
+- **IMAP Server Details:** Hostname, port number, and security protocol.
+- **Google Workspace Account:** Active destination user accounts.
+- **Google Cloud Configuration:** Required service-account credentials, such as a JSON Key or P12 Key, for the applicable authentication workflow.
+- **Domain-Wide Delegation:** Required Google Workspace administrative configuration when using the supported service-account workflow.
+- **Internet Connection:** Required to connect to source and destination email servers.
+- **Storage Permissions:** Appropriate read/write permissions for installation and export directories.
 
-Yes. You can preview email content, attachments, headers, MIME structure, and raw HTML before selecting the required items for export.
+**Note:** Check the vendor's current system-requirements page before installation, as supported operating systems and specifications can change.
 
-### 5. Does the software support bulk PST file processing?
+## Frequently Asked Questions
 
-Yes. Users can add multiple PST/OST files through file selection, folder selection, or drag and drop.
+### 1. What is DRS Softech IMAP to Google Workspace Migration Tool?
 
-### 6. Can I migrate PST files directly to Office 365?
+It is an email migration utility designed to transfer mailbox data from IMAP-enabled email accounts to Google Workspace. It supports single and batch migration, mailbox preview, filtering, and Google Workspace authentication using supported key-based methods.
 
-Yes. The software supports direct PST-to-Office 365 migration using Modern Authentication or Client Secret authentication.
+### 2. Can I migrate emails from Gmail, Yahoo, and Zoho to Google Workspace?
 
-### 7. Does the tool support CSV-based mailbox mapping?
+Yes. The software is designed to migrate emails from IMAP-enabled services such as Gmail, Yahoo Mail, Zoho Mail, AOL, Outlook.com, and other compatible IMAP servers to Google Workspace.
 
-Yes. You can import multiple users through a CSV file and map PST files to their respective Microsoft 365 User or Shared Mailbox destinations.
+### 3. Does the software support bulk IMAP to Google Workspace migration?
 
-### 8. Can I remove duplicate emails before exporting?
+Yes. Batch/CSV mode allows users to process multiple source IMAP mailboxes and map them to their corresponding Google Workspace destination accounts.
 
-Yes. The duplicate removal feature identifies repeated emails using sender, recipient, subject, and body information.
+### 4. Which authentication methods are supported for Google Workspace migration?
 
-### 9. Can I split large PST files?
+The product describes support for JSON Key File and P12 Key File authentication using a Google Cloud Service Account and Domain-Wide Delegation workflow. Required Google Workspace permissions and configuration must be completed before migration.
 
-Yes. The software provides a PST splitting option and automatically splits PST files exceeding 45 GB.
+### 5. Can I map multiple IMAP accounts to Google Workspace users?
 
-### 10. Can I save Outlook emails as PDF files?
+Yes. The software provides source-to-destination mailbox mapping so administrators can associate source IMAP accounts with the intended Google Workspace users.
 
-Yes. You can export individual emails into separate PDF files or combine multiple emails into a single PDF document.
+### 6. Does the tool preserve the original folder structure?
 
-### 11. What is the free demo limitation?
+The software is designed to preserve supported source mailbox folders and subfolders during migration. Provider-specific labels and metadata may not always transfer in the same way.
 
-The free demo allows up to 20,000 email previews and saves or migrates up to 100 emails per folder.
+### 7. Can I migrate only selected emails based on dates?
 
-### 12. Does the software provide migration reports?
+Yes. The Date Filter allows users to select emails within a specified date range. Advanced filters can further refine messages using Subject, To, From, CC, BCC, and Body fields.
 
-Yes. The Office 365 migration feature provides live statistics and session logs containing processed, skipped, failed, and saved attachment information.
+### 8. Does the software support incremental IMAP migration?
+
+Yes. The Skip Previously Migrated Data option is designed to avoid transferring previously migrated messages during subsequent migration sessions.
+
+### 9. Can I remove duplicate emails during migration?
+
+Yes. The duplicate-removal feature identifies repeated messages using criteria such as To, From, Subject, Body, and CC.
+
+### 10. Can I migrate contacts and calendars from IMAP to Google Workspace?
+
+IMAP migration is intended for email messages and mailbox folders. Contacts, calendars, tasks, notes, and other non-email data require separate migration methods.
 
 ## About DRS Softech
 
-DRS Softech provides professional data recovery, email migration, backup, and conversion solutions for individuals, IT administrators, and businesses. Its software products help users manage, recover, convert, and migrate important data across different platforms.
+DRS Softech develops software solutions for email migration, data conversion, backup, and recovery. Its products are designed to help individuals, IT administrators, managed service providers (MSPs), and organizations manage mailbox data and transfer information between email platforms.
 
 - **Official Website:** https://www.drssoftech.com/
-- **Product Page:** https://www.drssoftech.com/pst-viewer-tool/
-- **Download:** https://www.data-recovery-solutions.com/demo/pst-file-viewer.exe
+- **Product Page:** https://www.drssoftech.com/imap-to-google-workspace/
+- **Migration Guide:** https://www.drssoftech.com/blog/migrate-imap-email-to-google-workspace/
