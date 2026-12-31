@@ -1,3 +1,4 @@
+#DRS Softech IMAP to Google Workspace Migration Tool
 
 **DRS Softech IMAP to Google Workspace Migration Tool** is a dedicated email migration solution designed to transfer emails from any IMAP-enabled account, including Gmail, Yahoo Mail, Zoho Mail, AOL, Outlook.com, and other IMAP servers, directly to Google Workspace (formerly G Suite). Built for IT administrators, managed service providers (MSPs), and organizations of all sizes, the software simplifies individual and large-scale mailbox migration with Single Account and Batch/CSV modes. It supports Google Workspace authentication through JSON Key and P12 Key files, source-to-destination mailbox mapping, and migration of email messages and attachments while retaining supported folder organization and email properties. Advanced features such as incremental migration, duplicate removal, date filters, email preview, and detailed migration reports provide control over the migration process.
 
